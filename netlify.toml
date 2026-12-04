@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+
+[[edge_functions]]
+  function = "kyy-gate"
+  path = "/*"
+  excludedPath = ["/.netlify/*"]
